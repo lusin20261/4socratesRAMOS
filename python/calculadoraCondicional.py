@@ -12,23 +12,27 @@ while True:
 opcion = input("Elige una opcion: ")
 
 if opcion == "1":
-  num1 = input ("Ingresa el primer número: ")
+  num1 = input ("Ingresa el primer número: " )
   num1 = int (num1)
-  num2 = input ("Ingresa el segundo número")
   num2 = int (num2)
   print=("El resultado de la suma es:",num1+num2)
 
 elif opcion == "2":
-  num1 = input("Ingresa el primer número: ")
+  num1 = input("Ingresa el primer número:   " )
   num1 = int (num1) 
-  num2 = input("Ingresa el segundo numero: ")
+  num2 = input("Ingresa el segundo numero: " )
   num2 = int (num2)
   print("El resultado de la resta es",num1-num2)
 
+
 elif opcion == "3":
-   print("¡Gracias por usar la calculadora!")
+    print("¡Gracias por usar la calculadora")
+    break
 
+  
+else:
+    print("Opcion incorrecta intentalo de nuevo")
 
-   print("-----------------------------------")
-   print("               hasta pronto---------- ")
-        
+print("-----------------------------------")
+print("------------hasta pronto-----------")
+print("-----------------------------------")    
